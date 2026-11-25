@@ -78,7 +78,9 @@ export function Content() {
 
         <ol className="grid grid-cols-1 gap-6 md:grid-cols-3">
           <li className="bg-card border-border space-y-2 rounded-xl border p-6 shadow-sm">
-            <span className="text-accent text-xs font-bold tracking-wider uppercase">Step 1</span>
+            <span className="text-muted-foreground text-xs font-bold tracking-wider uppercase">
+              Step 1
+            </span>
             <h3 className="text-foreground text-base font-semibold">Select Output Settings</h3>
             <p className="text-muted-foreground text-xs leading-relaxed">
               Choose your target output format (JPG, PNG, WebP, or PDF) and adjust compression
@@ -87,7 +89,9 @@ export function Content() {
           </li>
 
           <li className="bg-card border-border space-y-2 rounded-xl border p-6 shadow-sm">
-            <span className="text-accent text-xs font-bold tracking-wider uppercase">Step 2</span>
+            <span className="text-muted-foreground text-xs font-bold tracking-wider uppercase">
+              Step 2
+            </span>
             <h3 className="text-foreground text-base font-semibold">Upload Files</h3>
             <p className="text-muted-foreground text-xs leading-relaxed">
               Drag and drop your images into the dropzone or click to choose files from your device.
@@ -95,7 +99,9 @@ export function Content() {
           </li>
 
           <li className="bg-card border-border space-y-2 rounded-xl border p-6 shadow-sm">
-            <span className="text-accent text-xs font-bold tracking-wider uppercase">Step 3</span>
+            <span className="text-muted-foreground text-xs font-bold tracking-wider uppercase">
+              Step 3
+            </span>
             <h3 className="text-foreground text-base font-semibold">Download Converted Media</h3>
             <p className="text-muted-foreground text-xs leading-relaxed">
               Download your converted images individually or batch save them all in seconds.
