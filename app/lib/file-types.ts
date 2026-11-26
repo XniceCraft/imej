@@ -1,8 +1,7 @@
 import type { FileType, OutputFileType } from '@/types/file'
 
-export const fileTypes: FileType[] = ['JPEG', 'PNG', 'WebP', 'AVIF', 'HEIC']
+export const fileTypes: FileType[] = ['JPEG', 'PNG', 'WebP', 'AVIF', 'HEIC', 'SVG']
 
-/** Supported encode targets (HEIC encoding not yet available). */
 export const outputFileTypes: OutputFileType[] = ['JPEG', 'PNG', 'WebP', 'AVIF']
 
 export function detectFileType(file: File): FileType | null {
@@ -13,6 +12,7 @@ export function detectFileType(file: File): FileType | null {
   if (ext === 'WEBP') return 'WebP'
   if (ext === 'AVIF') return 'AVIF'
   if (ext === 'HEIC' || ext === 'HEIF') return 'HEIC'
+  if (ext === 'SVG') return 'SVG'
 
   return null
 }

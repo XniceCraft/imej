@@ -2,7 +2,18 @@ import { z } from 'zod/mini'
 
 export const convertSchema = z.object({
   files: z.array(
-    z.file().check(z.mime(['image/jpeg', 'image/png', 'image/webp', 'image/avif', 'image/heic']))
+    z
+      .file()
+      .check(
+        z.mime([
+          'image/jpeg',
+          'image/png',
+          'image/webp',
+          'image/avif',
+          'image/heic',
+          'image/svg+xml',
+        ])
+      )
   ),
   imageType: z.enum(['JPEG', 'PNG', 'WebP', 'AVIF'] as const),
   quality: z.int().check(z.minimum(40), z.maximum(100)),

@@ -1,4 +1,3 @@
-import { type ConvertSchema } from './schema'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card'
@@ -18,6 +17,8 @@ import { RepeatIcon } from '@phosphor-icons/react/ssr'
 import { Controller, type Control } from 'react-hook-form'
 
 import { outputFileTypes } from '@/lib/file-types'
+
+import type { ConvertSchema } from '@/lib/validators/convert'
 
 const resizeOptions = [
   { label: 'Keep Original', value: 'keep' },

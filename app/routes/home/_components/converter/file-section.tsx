@@ -23,7 +23,7 @@ import { Controller, type Control } from 'react-hook-form'
 
 import { downloadFile } from '@/lib/utils/file'
 
-import type { ConvertSchema } from './schema'
+import type { ConvertSchema } from '@/lib/validators/convert'
 
 type FileConvertState =
   | { status: 'idle' }
@@ -46,7 +46,7 @@ export function ConverterFileSection({
       control={control}
       render={({ field }) => (
         <FileUpload
-          accept="image/jpeg, image/png, image/webp, image/avif, image/heic"
+          accept="image/jpeg, image/png, image/webp, image/avif, image/heic, image/svg+xml"
           value={field.value}
           onValueChange={(files) => {
             field.onChange(files)
@@ -72,7 +72,7 @@ export function ConverterFileSection({
             </div>
             <FileUploadTrigger
               render={(props) => (
-                <Button variant="outline" size="sm" className="mt-2 w-fit" {...props}>
+                <Button className="mt-2 w-fit" {...props}>
                   Browse files
                 </Button>
               )}

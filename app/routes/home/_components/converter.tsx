@@ -2,7 +2,6 @@ import { useCallback, useRef } from 'react'
 
 import { ConverterFileSection } from './converter/file-section'
 import { ConverterMenuSection } from './converter/menu'
-import { convertSchema, type ConvertSchema } from './converter/schema'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { useForm } from 'react-hook-form'
 
@@ -10,6 +9,7 @@ import { detectFileType } from '@/lib/file-types'
 import { convert } from '@/lib/services/converter'
 import { createZipBlob } from '@/lib/services/zip'
 import { downloadFile } from '@/lib/utils/file'
+import { convertSchema, type ConvertSchema } from '@/lib/validators/convert'
 
 import type { OutputFileType } from '@/types/file'
 
@@ -18,6 +18,7 @@ const OUTPUT_EXT: Record<OutputFileType, string> = {
   PNG: 'png',
   WebP: 'webp',
   AVIF: 'avif',
+  SVG: 'svg',
 }
 
 type FileConvertState =

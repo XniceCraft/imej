@@ -1,4 +1,4 @@
-export type FileType = 'JPEG' | 'PNG' | 'HEIC' | 'WebP' | 'AVIF'
+export type FileType = 'JPEG' | 'PNG' | 'HEIC' | 'WebP' | 'AVIF' | 'SVG'
 
 export type OutputFileType = Exclude<FileType, 'HEIC'>
 

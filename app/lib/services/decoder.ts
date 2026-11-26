@@ -25,6 +25,10 @@ const loaders = {
     const { decode } = await import('@jsquash/webp')
     return (buffer) => decode(buffer)
   }),
+  SVG: createCodecLoader<DecodeFn>('SVG decoder', async () => {
+    const { decode } = await import('./svg/decode')
+    return (buffer) => decode(buffer)
+  }),
 }
 
 function getLoader(fileType: FileType) {
@@ -37,6 +41,8 @@ function getLoader(fileType: FileType) {
       return loaders.JPEG
     case 'PNG':
       return loaders.PNG
+    case 'SVG':
+      return loaders.SVG
     default:
       return loaders.WEBP
   }
